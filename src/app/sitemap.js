@@ -1,8 +1,9 @@
+import { ALL_PRODUCTS } from '../lib/products';
 import { getAllPosts } from '../lib/blog';
 import { SITE } from '../lib/site';
 
 export default function sitemap() {
-  const products = ['diya', 'fountain', 'temple', 'Tulsipot', 'wash-basin', 'inlay-work', 'carving-work', 'marble-slab', 'mini-items', 'pedestal-basin'];
+  const products = Object.keys(ALL_PRODUCTS);
   const posts = getAllPosts();
   const latest = posts.map((post) => post.updated || post.date).sort().at(-1);
   return [

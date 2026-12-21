@@ -60,7 +60,6 @@ export const metadata = {
   openGraph: {
     title: "Legacy Marble",
     description: "Custom marble products and handcrafted stone surfaces from Makrana.",
-    url: "https://legacy-marble.com",
     siteName: "Legacy Marble",
     images: [
       {
